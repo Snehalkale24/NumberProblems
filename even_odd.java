@@ -22,7 +22,7 @@ public class even_odd{
 	{
 		if(no%2==0)
 		{
-			System.out.println("even:"+no);
+			System.out.println("even"+no);
 		}
 		else{
 			System.out.println("odd:"+no);
@@ -30,9 +30,6 @@ public class even_odd{
 	}
 	public static void main(String args[])
 	{
-		Scanner s=new Scanner(System.in);
-		int n=s.nextInt();
-		even(n);
-
+		even(23);
 	}
 }
