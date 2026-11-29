@@ -18,21 +18,22 @@
 // 	}
 // }
 
-public class largest_two_no{
+import java.util.*;
+public class larget_two_no{
 	public static void main(String args[])
 	{
-		int a=23;
+		int a=34;
 		int b=23;
 		if(a>b)
 		{
-			System.out.println("a is largest:"+a);
+			System.out.println("a is largest"+a);
 		}
 		else if(a<b)
 		{
-			System.out.println("b is lagest:"+b);
+			System.out.println("b is largest:"+b);
 		}
 		else{
-			System.out.println("both no are equal:");
+			System.out.println("both equal");
 		}
 	}
 }
