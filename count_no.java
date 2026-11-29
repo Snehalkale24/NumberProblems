@@ -31,6 +31,6 @@ public class count_no{
 	}
 	public static void main(String args[])
 	{
-		count(1234);
+		count(12345);
 	}
 }
