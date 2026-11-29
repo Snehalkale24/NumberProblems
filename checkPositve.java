@@ -23,22 +23,22 @@
 
 import java.util.*;
 public class checkPositive{
-    public static void check(int no)
+public static void check(int no)
+{
+    if(no>0)
     {
-        if(no>0)
-        {
-            System.out.println("positive");
-        }
-        else if(no<0)
-        {
-            System.out.println("negative");
-        }
-        else{
-            System.out.println("zero");
-        }
+        System.out.println("positive");
     }
-    public static void main(String args[])
+    else if(no<0)
     {
-        check(34);
+        System.out.println("negative:");
     }
+    else{
+        System.out.println("zero");
+    }
+}
+public static void main(String args[])
+{
+    check(23);
+}
 }
